@@ -1,58 +1,233 @@
-.navbar{
-    padding: 20px 0px;
+.navbar {
+    width: 100%;
+    padding: 20px 0;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    position: relative;
+    z-index: 100;
 }
-.navbar .logo{
+
+.navbar .logo {
     width: 150px;
+    cursor: pointer;
 }
-.navbar-menu{
-    display: flex;
-    list-style: none;
-    gap: 20px;
-    color: #49557e;
-    font-size: 18px;
-}
-.navbar-right{
+
+.navbar-menu {
     display: flex;
     align-items: center;
-    gap: 40px;
+    list-style: none;
+    gap: 28px;
+    color: #49557e;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
 }
-.navbar button{
-    baclkground: transparent;
+
+.navbar-menu li {
+    cursor: pointer;
+    transition: color 0.3s ease;
+    position: relative;
+}
+
+.navbar-menu li:hover {
+    color: tomato;
+}
+
+.navbar .active {
+    padding-bottom: 5px;
+    border-bottom: 2px solid #49557e;
+}
+
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar-right img {
+    width: 22px;
+    cursor: pointer;
+}
+
+.navbar-search-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.navbar-search-icon .dot {
+    position: absolute;
+    min-width: 8px;
+    min-height: 8px;
+    background-color: tomato;
+    border-radius: 50%;
+    top: -5px;
+    right: -5px;
+}
+
+.navbar button {
+    background: transparent;
     font-size: 16px;
     color: #49557e;
     border: 1px solid tomato;
     padding: 10px 30px;
     border-radius: 50px;
     cursor: pointer;
-    transition: 0.3s;
+    transition: all 0.3s ease;
+    white-space: nowrap;
 }
 
-.navbar button:hover{
+.navbar button:hover {
     background-color: #fff4f2;
-
+    color: tomato;
 }
 
-.navbar .active{
-    padding-bottom: 2px;
-    border-bottom: 2px solid #49557e;
-}
-.navbar li{
-    cursor: pointer;
+/* =========================
+   Tablet
+========================= */
+
+@media (max-width: 1050px) {
+    .navbar {
+        padding: 18px 0;
+    }
+
+    .navbar .logo {
+        width: 140px;
+    }
+
+    .navbar-menu {
+        gap: 20px;
+        font-size: 17px;
+    }
+
+    .navbar-right {
+        gap: 22px;
+    }
+
+    .navbar-right img {
+        width: 21px;
+    }
+
+    .navbar button {
+        padding: 8px 24px;
+        font-size: 15px;
+    }
 }
 
-.navbar-search-icon{
-    position: relative;
+/* =========================
+   Small Tablet
+========================= */
+
+@media (max-width: 900px) {
+    .navbar .logo {
+        width: 130px;
+    }
+
+    .navbar-menu {
+        gap: 15px;
+        font-size: 15px;
+    }
+
+    .navbar-right {
+        gap: 18px;
+    }
+
+    .navbar-right img {
+        width: 20px;
+    }
+
+    .navbar button {
+        padding: 7px 18px;
+        font-size: 14px;
+    }
 }
 
-.navbar-search-icon .dot{
-    position: absolute;
-    min-width: 10px;
-    min-height: 10px;
-    background-color: tomato;
-    border-radius: 5px;
-    top: -8px;
-    right: -8px;
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 750px) {
+    .navbar {
+        padding: 15px 0;
+    }
+
+    .navbar .logo {
+        width: 120px;
+    }
+
+    .navbar-menu {
+        display: none;
+    }
+
+    .navbar-right {
+        gap: 15px;
+    }
+
+    .navbar-right img {
+        width: 19px;
+    }
+
+    .navbar button {
+        padding: 7px 16px;
+        font-size: 14px;
+    }
+}
+
+/* =========================
+   Small Mobile
+========================= */
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 12px 0;
+    }
+
+    .navbar .logo {
+        width: 105px;
+    }
+
+    .navbar-right {
+        gap: 10px;
+    }
+
+    .navbar-right img {
+        width: 18px;
+    }
+
+    .navbar button {
+        padding: 6px 13px;
+        font-size: 13px;
+    }
+
+    .navbar-search-icon .dot {
+        min-width: 7px;
+        min-height: 7px;
+        top: -4px;
+        right: -4px;
+    }
+}
+
+/* =========================
+   Very Small Mobile
+========================= */
+
+@media (max-width: 360px) {
+    .navbar .logo {
+        width: 95px;
+    }
+
+    .navbar-right {
+        gap: 8px;
+    }
+
+    .navbar button {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+
+    .navbar-right img {
+        width: 17px;
+    }
 }

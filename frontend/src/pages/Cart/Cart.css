@@ -1,0 +1,161 @@
+
+.cart {
+    width: 90%;
+    margin: 50px auto;
+    color: #333;
+}
+
+.cart-items {
+    width: 100%;
+}
+
+.cart hr {
+    height: 1px;
+    background-color: #e2e2e2;
+    border: none;
+    margin: 15px 0;
+}
+
+.cart-items-tittle {
+    display: grid;
+    grid-template-columns: 0.8fr 2fr 1fr 1fr 1fr 0.7fr;
+    align-items: center;
+    gap: 20px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.cart-items-tittle p {
+    margin: 0;
+}
+
+.cart-items-item {
+    margin: 18px 0;
+    font-size: 14px;
+}
+
+.cart-items-item img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.cart-items-item p {
+    margin: 0;
+}
+
+.cart-items-item p:last-child {
+    color: #777;
+    font-size: 18px;
+    cursor: pointer;
+    width: fit-content;
+    transition: all 0.2s ease;
+}
+
+.cart-items-item p:last-child:hover {
+    color: tomato;
+    transform: scale(1.15);
+}
+
+
+/* ================================
+   Price & Total
+================================ */
+
+.cart-items-item p:nth-child(3),
+.cart-items-item p:nth-child(5) {
+    font-weight: 500;
+}
+
+
+/* ================================
+   Responsive - Tablet
+================================ */
+
+@media (max-width: 750px) {
+
+    .cart {
+        width: 94%;
+        margin: 35px auto;
+    }
+
+    .cart-items-tittle {
+        grid-template-columns: 0.7fr 1.8fr 1fr 0.9fr 1fr 0.5fr;
+        gap: 10px;
+        font-size: 13px;
+    }
+
+    .cart-items-item {
+        margin: 15px 0;
+    }
+
+    .cart-items-item img {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+
+/* ================================
+   Responsive - Mobile
+================================ */
+
+@media (max-width: 550px) {
+
+    .cart {
+        width: 95%;
+        margin: 25px auto;
+    }
+
+    .cart-items-tittle {
+        grid-template-columns: 0.7fr 1.5fr 0.8fr 0.8fr 1fr 0.5fr;
+        gap: 7px;
+        font-size: 11px;
+    }
+
+    .cart-items-item {
+        font-size: 11px;
+    }
+
+    .cart-items-item img {
+        width: 42px;
+        height: 42px;
+        border-radius: 6px;
+    }
+
+    .cart-items-item p:last-child {
+        font-size: 15px;
+    }
+}
+
+
+/* ================================
+   Very Small Mobile
+================================ */
+
+@media (max-width: 400px) {
+
+    .cart {
+        width: 96%;
+    }
+
+    .cart-items-tittle {
+        grid-template-columns: 0.7fr 1.4fr 0.8fr 0.8fr 0.9fr 0.4fr;
+        gap: 5px;
+        font-size: 9px;
+    }
+
+    .cart-items-item img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .cart-items-item {
+        font-size: 9px;
+    }
+
+    .cart-items-item p:last-child {
+        font-size: 13px;
+    }
+}
