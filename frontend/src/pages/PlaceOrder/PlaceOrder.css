@@ -1,0 +1,130 @@
+.place-order {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 50px;
+    margin-top: 50px;
+    margin-bottom: 80px;
+}
+
+.place-order-left {
+    width: 100%;
+    max-width: 650px;
+}
+
+.place-order-left .title {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    color: #262626;
+}
+
+.place-order-left input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    padding: 12px 15px;
+    border: 1px solid #c9c9c9;
+    border-radius: 4px;
+    outline: none;
+    font-size: 14px;
+}
+
+.place-order-left input:focus {
+    border-color: tomato;
+}
+
+.multi-fields {
+    display: flex;
+    gap: 15px;
+}
+
+.multi-fields input {
+    width: 50%;
+}
+
+.place-order-right {
+    width: 100%;
+    max-width: 450px;
+}
+
+.cart-total {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.cart-total h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #262626;
+}
+
+.cart-total-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #555;
+    font-size: 15px;
+    margin: 10px 0;
+}
+
+.cart-total-details b {
+    color: #262626;
+    font-size: 17px;
+}
+
+.cart-total hr {
+    border: none;
+    border-top: 1px solid #e2e2e2;
+    margin: 10px 0;
+}
+
+.cart-total button {
+    width: 100%;
+    border: none;
+    padding: 14px 20px;
+    background-color: tomato;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.cart-total button:hover {
+    background-color: #e44d32;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .place-order {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .place-order-left,
+    .place-order-right {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 500px) {
+    .place-order {
+        margin-top: 30px;
+    }
+
+    .place-order-left .title {
+        font-size: 24px;
+    }
+
+    .multi-fields {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .multi-fields input {
+        width: 100%;
+    }
+}
