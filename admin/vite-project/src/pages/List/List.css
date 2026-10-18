@@ -1,0 +1,80 @@
+
+.list {
+  width: 100%;
+  margin: 30px 0 0;
+  padding: 0 30px;
+  color: #333;
+  box-sizing: border-box;
+}
+
+.list > p {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.list-table {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.list-table-format {
+  display: grid;
+  grid-template-columns: 0.7fr 2fr 1.5fr 1fr 0.7fr;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 15px;
+  border: 1px solid #e2e2e2;
+  font-size: 14px;
+  min-width: 550px;
+}
+
+.list-table-format.title {
+  background-color: #f9f9f9;
+  font-weight: 600;
+}
+
+.list-table-format img {
+  width: 50px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.list-table-format p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.delete-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 5px;
+  background-color: #fff0ed;
+  color: tomato;
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background-color: tomato;
+  color: white;
+}
+
+.empty-message {
+  padding: 20px 0;
+  color: #777;
+}
+
+@media (max-width: 600px) {
+  .list {
+    padding: 0 10px;
+  }
+
+  .list-table-format {
+    padding: 10px;
+    gap: 8px;
+  }
+}
