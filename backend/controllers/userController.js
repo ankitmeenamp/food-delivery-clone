@@ -6,7 +6,22 @@ import validator from "validator"
 
 // Login user 
 const loginUser = async (req, res)=>{
-    
+    const {email, password}= res.body;
+    try {
+        const user = await userModel.findOne({email})
+
+        if(!user){
+            return res.json({success:false, message:"User Doesn't exist"})
+        }
+
+        const isMatch = await bcrypt.compare(password,user.password);
+
+        if(!isMatch){
+            return res.json({success:false, message:"Invalid credentials"})
+        }
+    } catch (error) {
+        
+    }
 }
 
 const createToken = (id)=>{

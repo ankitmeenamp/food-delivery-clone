@@ -8,7 +8,6 @@ const List = () => {
   const [list, setList] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Fetch all food items
   const fetchList = async () => {
     try {
       setLoading(true);
@@ -29,7 +28,6 @@ const List = () => {
     }
   };
 
-  // Remove food item
   const removeFood = async (id) => {
     const confirmDelete = window.confirm(
       'Are you sure you want to delete this food item?'
@@ -94,7 +92,6 @@ const List = () => {
                     event.currentTarget.style.visibility = 'hidden';
                   }}
                 />
-
                 <p>{item.name}</p>
                 <p>{item.category}</p>
                 <p>₹{item.price}</p>

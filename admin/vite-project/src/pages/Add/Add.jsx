@@ -55,10 +55,9 @@ const Add = () => {
           price: '',
           category: 'Salad',
         });
-
         setImage(false);
-
         event.target.reset();
+
       } else {
         alert(response.data.message || 'Failed to add food');
       }

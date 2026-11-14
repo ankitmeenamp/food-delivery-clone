@@ -14,10 +14,8 @@ const App = () => {
     <div>
       <Navbar />
       <hr />
-
       <div className="app-content">
         <Sidebar />
-
         <div className="page-content">
           <Routes>
             <Route path="/add" element={<Add />} />
