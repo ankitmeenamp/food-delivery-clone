@@ -116,6 +116,61 @@
     }
 }
 
+/* Profile Dropdown */
+
+.navbar-profile {
+    position: relative;
+    cursor: pointer;
+}
+
+.nav-profile-dropdown {
+    position: absolute;
+    display: none;
+    right: 0;
+    top: 100%;
+    z-index: 10;
+    list-style: none;
+    background-color: #fff2ef;
+    padding: 12px 20px;
+    border-radius: 5px;
+    border: 1px solid tomato;
+    min-width: 150px;
+}
+
+.navbar-profile:hover .nav-profile-dropdown {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-profile-dropdown li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.nav-profile-dropdown li:hover {
+    color: tomato;
+}
+
+.nav-profile-dropdown img {
+    width: 20px;
+    height: 20px;
+}
+
+.nav-profile-dropdown p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.nav-profile-dropdown hr {
+    border: none;
+    height: 1px;
+    background-color: #ddd;
+}
+
+
 /* =========================
    Small Tablet
 ========================= */
