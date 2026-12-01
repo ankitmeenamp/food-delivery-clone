@@ -51,9 +51,12 @@ const PlaceOrder=() => {
       alert("Error")
      }     
   }
+
+  const navigate = useNavigate();
+
   useEffect(()=>{
    if(!token){
-    
+
    }
   },[token])
 
