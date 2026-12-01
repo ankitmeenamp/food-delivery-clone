@@ -52,7 +52,9 @@ const PlaceOrder=() => {
      }     
   }
   useEffect(()=>{
-
+   if(!token){
+    
+   }
   },[token])
 
   return (
