@@ -2,6 +2,7 @@
 import React, { useEffect, useState } from 'react';
 import './Orders.css';
 import axios from 'axios';
+import {toast} from "react-toastify"
 
 const Orders = () => {
   const url = 'http://localhost:4000';
@@ -19,7 +20,10 @@ const Orders = () => {
 
       if (response.data.success) {
         setOrders(response.data.data || []);
+        console.log(response.data.data);
+        
       } else {
+        toast.error("Error")
         console.error(response.data.message);
       }
     } catch (error) {
@@ -61,7 +65,7 @@ const Orders = () => {
 
   return (
     <div className="orders">
-      <h3>Order Management</h3>
+      <h3>Order Page</h3>
 
       {loading ? (
         <p>Loading orders...</p>
