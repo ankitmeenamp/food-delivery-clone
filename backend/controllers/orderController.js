@@ -7,7 +7,7 @@ const stripe = new Stripe(process.env.STRIPE_SECRET_KEY)
 // placing user order for frontend
 const placeOrder = async (req, res)=>{
     
-    const frontend_url = "http://localhost:5173"
+    const frontend_url = "http://localhost:5174"
 
     try {
         const newOrder = new orderModel({
@@ -59,7 +59,7 @@ const verifyOrder = async (req, res)=>{
     try {
         if(success == "true"){
             await orderModel.findByIdAndUpdate(orderId,{payment:true});
-            res.json({success:true,message:"Not Paid"})
+            res.json({success:true,message:"Paid"})
         }
     } catch (error) {
         console.log(error);
@@ -76,7 +76,31 @@ const userOrders = async (req,res)=>{
         console.log(error);
         res.json({success:false,message:"Error"})
     }
+}
+
+// Listing orders for admin panel
+const listOrders = async(req,res)=>{
+  try {
+    const orderds = await orderModel.find({});
+    res.json({success:true,data:orderds})
+  } catch (error) {
+    console.log(error);
+    res.json({success:false,message:"Error"})  
+  }
+}
+
+// Api for updating order status
+const updateStatus = async(req,res)=>{
+    try {
+        await orderModel.findByIdAndUpdate(req.body.orderId,{status:req.body.status});
+        res.json({success:true,message:"Stats Updated"})
+    } catch (error) {
+        console.log(error);
+        res.json({success:false,message:"Error"})  
+        
+    }
 
 }
 
-export {placeOrder,verifyOrder,userOrders}
+
+export {placeOrder,verifyOrder,userOrders, listOrders, updateStatus}
