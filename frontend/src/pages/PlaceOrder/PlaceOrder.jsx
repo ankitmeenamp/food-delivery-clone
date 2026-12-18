@@ -1,4 +1,5 @@
 import React, { useContext, useEffect } from 'react'
+import { useNavigate } from 'react-router-dom'
 import './PlaceOrder.css'
 import { StoreContext } from '../../context/StoreContext'
 import { useState } from 'react'
@@ -56,6 +57,10 @@ const PlaceOrder=() => {
 
   useEffect(()=>{
    if(!token){
+    navigate('/cart')
+   }
+   else if(getTotalCartAmount()===0){
+    navigate('/cart')
 
    }
   },[token])
