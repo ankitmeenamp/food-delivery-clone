@@ -221,6 +221,6 @@ GitHub: [@ankitmeenamp](https://github.com/ankitmeenamp)
 
 Repository: [Food Delivery Clone](https://github.com/ankitmeenamp/food-delivery-clone)
 
----
+----
 
 ⭐ If you like this project, consider giving it a star on GitHub!
