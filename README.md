@@ -202,18 +202,6 @@ Open the local URL displayed in the terminal.
 
 This project uses **Stripe** for online payments. For development and testing, use Stripe test API keys and test cards.
 
-## 📸 Screenshots
-
-Project screenshots can be added here:
-
-- Home Page
-- Food Menu
-- Shopping Cart
-- Login and Registration
-- Checkout Page
-- Admin Dashboard
-- Order Management
-
 ## 🔮 Future Improvements
 
 - Real-time order tracking
